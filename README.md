@@ -14,7 +14,7 @@ with an existing Prometheus/node_exporter workflow.
 · [Run the portable synthetic broker example](docs/BROKERED_OPERATOR.md#portable-in-process-reference)
 · [Inert developer contract example](docs/security-control-handoff.md)
 · [Run the first kill](#run-the-first-kill)
-· [Current-run Q&A](https://github.com/noqt/Lumi-Eggcracker/discussions/categories/q-a)
+· [Pre-run compatibility and current-run Q&A](https://github.com/noqt/Lumi-Eggcracker/discussions/categories/q-a)
 · [Private security report](https://github.com/noqt/Lumi-Eggcracker/security/advisories/new)
 
 Maintained by [noqt](https://github.com/noqt), which builds open-source software for security and risk. This is an alpha; independent field use and assurance remain unproved.
@@ -66,6 +66,8 @@ harmless synthetic process tree and shows whether the kill mechanism worked.
 no workspace, build, installation or service. [Check compatibility
 now](#check-host-compatibility), then continue to the full demonstration only
 on a disposable supported host. A passing preflight is not a containment result.
+
+Have a voluntary setup or compatibility question before running? Use the existing [Q&A](https://github.com/noqt/Lumi-Eggcracker/discussions/categories/q-a) and share only your coarse host type and version, intended job, and question. Keep logs, paths, secrets, and security details out of public Q&A. A question is not consent to run an evaluation; use the result form only after an observed supported-path result.
 
 The hosted proof tests only the kill mechanism. It does not install Eggcracker,
 download a model, recognise an AI workload or prove product-wide effectiveness.
